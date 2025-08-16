@@ -218,15 +218,15 @@ const Milestones = () => {
       {/* Analytics Grid */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-2 sm:gap-3 mb-4 sm:mb-6">
         <Card className="bg-gradient-to-br from-neural-blue/5 to-electric-teal/5 border-electric-teal/20">
-          <CardContent className="p-4 text-center">
-            <div className="flex items-center justify-center gap-2 mb-1">
-              <Target className="h-4 w-4 text-electric-teal" />
+          <CardContent className="p-2 sm:p-3 text-center">
+            <div className="flex items-center justify-center gap-1 mb-1">
+              <Target className="h-3 w-3 sm:h-4 sm:w-4 text-electric-teal" />
               <div className="text-sm font-bold text-electric-teal">
                 {analytics.tasksCompleted}
               </div>
             </div>
-            <div className="text-xs text-gray-800 dark:text-gray-200 font-medium">Tasks Done</div>
-            <div className="text-xs text-electric-teal">
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Tasks Done</div>
+            <div className="text-[10px] sm:text-xs text-electric-teal">
               of {analytics.totalTasks}
             </div>
           </CardContent>
