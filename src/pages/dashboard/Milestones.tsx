@@ -197,16 +197,16 @@ const Milestones = () => {
       </div>
 
       {/* Learning Focus - Dynamic based on current milestone */}
-      <Card className="mb-6">
-        <CardContent className="p-6">
-          <h3 className="text-xs font-semibold mb-4 flex items-center gap-2">
+      <Card className="mb-3 sm:mb-4">
+        <CardContent className="p-3 sm:p-4">
+          <h3 className="text-xs font-semibold mb-3 flex items-center gap-2">
             <Zap className="h-4 w-4 text-electric-teal" />
             This Week's Learning Focus
           </h3>
-          <div className="bg-gradient-to-r from-neural-blue/8 to-electric-teal/8 border border-electric-teal/30 rounded-lg p-4">
-            <div className="flex items-center gap-3 mb-2">
-              <currentMilestone.icon className="h-5 w-5 text-logo-teal" />
-              <div>
+          <div className="bg-gradient-to-r from-neural-blue/8 to-electric-teal/8 border border-electric-teal/30 rounded-lg p-3">
+            <div className="flex items-center gap-2 sm:gap-3 mb-2">
+              <currentMilestone.icon className="h-4 w-4 sm:h-5 sm:w-5 text-logo-teal flex-shrink-0" />
+              <div className="min-w-0">
                 <h4 className="font-semibold text-xs text-electric-teal">{analytics.focusArea}</h4>
                 <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">{analytics.insights}</p>
               </div>
