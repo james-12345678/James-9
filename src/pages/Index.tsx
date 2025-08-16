@@ -385,7 +385,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">AI Phone Assistant</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">AI Phone Assistant</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Digital extension for texts, emails & searches
                         </p>
@@ -405,7 +405,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Twin Token</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Twin Token</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Blockchain verified unique twin with content markers
                         </p>
@@ -425,7 +425,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Multi Languages</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Multi Languages</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           International & local language support
                         </p>
@@ -445,7 +445,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Live Internet</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Live Internet</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Turn chats into monetizable blogs
                         </p>
@@ -473,7 +473,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">AI Phone Assistant</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">AI Phone Assistant</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Digital extension for texts, emails & searches
                         </p>
@@ -493,7 +493,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Twin Token</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Twin Token</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Blockchain verified unique twin with content markers
                         </p>
@@ -513,7 +513,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Multi Languages</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Multi Languages</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           International & local language support
                         </p>
@@ -533,7 +533,7 @@ const Index = () => {
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Live Internet</h3>
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">Live Internet</h3>
                         <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
                           Turn chats into monetizable blogs
                         </p>
@@ -702,7 +702,7 @@ const Index = () => {
                   to="/blog/education-revolution"
                   className="text-logo-blue hover:underline text-xs font-medium"
                 >
-                  Read more →
+                  Read more ��
                 </Link>
               </CardContent>
             </Card>
