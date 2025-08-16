@@ -348,10 +348,10 @@ const Milestones = () => {
       </Card>
 
       {/* Week Progress */}
-      <Card className="mt-6">
-        <CardContent className="p-6">
-          <h3 className="text-xs font-semibold mb-4">This Week's Activity</h3>
-          <div className="grid grid-cols-7 gap-2">
+      <Card className="mt-3 sm:mt-4">
+        <CardContent className="p-3 sm:p-4">
+          <h3 className="text-xs font-semibold mb-3">This Week's Activity</h3>
+          <div className="grid grid-cols-7 gap-1 sm:gap-2">
             {["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map(
               (day, index) => {
                 const isCompleted = index < 5; // Mock: first 5 days completed
@@ -359,11 +359,11 @@ const Milestones = () => {
 
                 return (
                   <div key={day} className="text-center">
-                    <div className="text-xs text-gray-800 dark:text-gray-200 font-medium mb-1">
+                    <div className="text-[9px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium mb-1">
                       {day}
                     </div>
                     <div
-                      className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-medium mx-auto ${
+                      className={`w-6 h-6 sm:w-8 sm:h-8 rounded-full flex items-center justify-center text-[9px] sm:text-xs font-medium mx-auto ${
                         isCompleted
                           ? "bg-green-100 text-green-700"
                           : isToday
@@ -372,7 +372,7 @@ const Milestones = () => {
                       }`}
                     >
                       {isCompleted ? (
-                        <CheckCircle className="h-4 w-4" />
+                        <CheckCircle className="h-3 w-3 sm:h-4 sm:w-4" />
                       ) : (
                         index + 1
                       )}
@@ -382,8 +382,8 @@ const Milestones = () => {
               },
             )}
           </div>
-          <div className="mt-4 text-center">
-            <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+          <div className="mt-3 sm:mt-4 text-center">
+            <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
               {analytics.streakDays} day streak • Keep going!
             </p>
           </div>
