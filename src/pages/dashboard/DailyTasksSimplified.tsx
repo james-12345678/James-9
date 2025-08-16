@@ -110,12 +110,12 @@ const DailyTasks = () => {
 
       {/* Today's Tasks */}
       {pendingTasks.length > 0 && (
-        <div className="space-y-3">
-          <h2 className="text-sm font-medium">Today's Tasks</h2>
+        <div className="space-y-2 sm:space-y-3">
+          <h2 className="text-xs sm:text-sm font-medium">Today's Tasks</h2>
           {pendingTasks.map((task) => (
             <Card key={task.id} className="transition-all duration-300 hover:shadow-lg hover:shadow-electric-teal/20 hover:border-electric-teal/30 bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/20 shadow-sm">
-              <CardContent className="p-3 sm:p-4">
-                <div className="flex items-start gap-3">
+              <CardContent className="p-3">
+                <div className="flex items-start gap-2 sm:gap-3">
                   <Button
                     variant="ghost"
                     size="sm"
@@ -123,41 +123,41 @@ const DailyTasks = () => {
                       setActiveTask(activeTask?.id === task.id ? null : task);
                       setTaskResponse("");
                     }}
-                    className="p-0 h-auto"
+                    className="p-0 h-auto flex-shrink-0"
                   >
-                    <Circle className={`h-6 w-6 ${
+                    <Circle className={`h-5 w-5 sm:h-6 sm:w-6 ${
                       activeTask?.id === task.id
                         ? "text-electric-teal"
                         : "text-foreground/80 hover:text-electric-teal"
                     }`} />
                   </Button>
 
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <div className="flex items-start justify-between gap-3">
-                      <div className="flex-1">
-                        <h3 className="text-xs font-semibold mb-1 text-gray-900 dark:text-white">
+                      <div className="flex-1 min-w-0">
+                        <h3 className="text-[10px] sm:text-xs font-semibold mb-1 text-gray-900 dark:text-white">
                           {task.title}
                         </h3>
-                        <p className="text-xs text-gray-700 dark:text-gray-300 font-medium">
+                        <p className="text-[10px] sm:text-xs text-gray-700 dark:text-gray-300 font-medium">
                           {task.description}
                         </p>
                       </div>
                     </div>
 
                     {activeTask?.id === task.id && (
-                      <div className="mt-3 pt-3 border-t">
+                      <div className="mt-2 sm:mt-3 pt-2 sm:pt-3 border-t">
                         <Textarea
                           placeholder="Tell me about this..."
                           value={taskResponse}
                           onChange={(e) => setTaskResponse(e.target.value)}
                           rows={2}
-                          className="text-xs mb-3"
+                          className="text-[10px] sm:text-xs mb-2 sm:mb-3"
                         />
                         <Button
                           onClick={() => handleTaskComplete(task.id)}
                           disabled={!taskResponse.trim()}
                           size="sm"
-                          className="w-full"
+                          className="w-full text-xs"
                         >
                           Complete
                         </Button>
