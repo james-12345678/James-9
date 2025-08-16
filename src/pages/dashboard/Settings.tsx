@@ -124,7 +124,7 @@ const Settings = () => {
                 <div className="flex flex-wrap gap-1 sm:gap-2">
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.personality === "friendly"
                         ? "default"
@@ -141,7 +141,7 @@ const Settings = () => {
                   </Button>
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.personality === "professional"
                         ? "default"
@@ -164,7 +164,7 @@ const Settings = () => {
                 <div className="flex flex-wrap gap-2">
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.responseStyle === "brief"
                         ? "default"
@@ -181,7 +181,7 @@ const Settings = () => {
                   </Button>
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.responseStyle === "detailed"
                         ? "default"
@@ -204,7 +204,7 @@ const Settings = () => {
                 <div className="flex flex-wrap gap-2">
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.learningMode === "active"
                         ? "default"
@@ -221,7 +221,7 @@ const Settings = () => {
                   </Button>
                   <Button
                     size="sm"
-                    className="text-xs"
+                    className="text-[10px] sm:text-xs"
                     variant={
                       twinSettings.learningMode === "passive"
                         ? "default"
