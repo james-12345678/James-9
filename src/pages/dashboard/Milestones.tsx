@@ -233,38 +233,38 @@ const Milestones = () => {
         </Card>
 
         <Card className="bg-gradient-to-br from-cyber-blue/5 to-neural-blue/5 border-cyber-blue/20">
-          <CardContent className="p-4 text-center">
-            <div className="flex items-center justify-center gap-2 mb-1">
-              <Zap className="h-4 w-4 text-cyber-blue" />
+          <CardContent className="p-2 sm:p-3 text-center">
+            <div className="flex items-center justify-center gap-1 mb-1">
+              <Zap className="h-3 w-3 sm:h-4 sm:w-4 text-cyber-blue" />
               <div className="text-sm font-bold text-cyber-blue">
                 {analytics.twinAccuracy}%
               </div>
             </div>
-            <div className="text-xs text-gray-800 dark:text-gray-200 font-medium">Twin Accuracy</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Twin Accuracy</div>
           </CardContent>
         </Card>
 
         <Card className="bg-gradient-to-br from-ai-accent/5 to-electric-teal/5 border-ai-accent/20">
-          <CardContent className="p-4 text-center">
-            <div className="flex items-center justify-center gap-2 mb-1">
-              <TrendingUp className="h-4 w-4 text-ai-accent" />
+          <CardContent className="p-2 sm:p-3 text-center">
+            <div className="flex items-center justify-center gap-1 mb-1">
+              <TrendingUp className="h-3 w-3 sm:h-4 sm:w-4 text-ai-accent" />
               <div className="text-sm font-bold text-ai-accent">
                 {analytics.weeklyProgress}%
               </div>
             </div>
-            <div className="text-xs text-gray-800 dark:text-gray-200 font-medium">Week Progress</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Week Progress</div>
           </CardContent>
         </Card>
 
         <Card className="bg-gradient-to-br from-neural-blue/5 to-ai-accent/5 border-neural-blue/20">
-          <CardContent className="p-4 text-center">
-            <div className="flex items-center justify-center gap-2 mb-1">
-              <Clock className="h-4 w-4 text-neural-blue" />
+          <CardContent className="p-2 sm:p-3 text-center">
+            <div className="flex items-center justify-center gap-1 mb-1">
+              <Clock className="h-3 w-3 sm:h-4 sm:w-4 text-neural-blue" />
               <div className="text-sm font-bold text-neural-blue">
                 {analytics.timeSpent}
               </div>
             </div>
-            <div className="text-xs text-gray-800 dark:text-gray-200 font-medium">This Week</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">This Week</div>
           </CardContent>
         </Card>
       </div>
