@@ -289,9 +289,88 @@ const Index = () => {
             </div>
 
             {/* Enhanced AI Twin Capabilities Showcase */}
-            <div className="relative overflow-hidden py-12 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20 shadow-2xl">
+            <div className="relative overflow-hidden py-8 sm:py-12 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20 shadow-2xl">
               <div className="absolute inset-0 bg-gradient-to-r from-electric-teal/5 via-transparent to-cyber-blue/5"></div>
-              <div className="flex animate-marquee-features relative z-10">
+
+              {/* Mobile: Static Grid Layout */}
+              <div className="block sm:hidden px-4">
+                <div className="grid grid-cols-2 gap-3 max-w-sm mx-auto">
+                  {/* Card 1: AI Phone Assistant */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-electric-teal/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-electric-teal via-neural-blue to-cyber-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      1
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-electric-teal to-neural-blue rounded-xl flex items-center justify-center shadow-lg">
+                        <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">AI Phone Assistant</h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Digital extension for texts, emails & searches
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 2: Blockchain Token */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-neural-blue/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      2
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-xl flex items-center justify-center shadow-lg">
+                        <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">Twin Token</h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Blockchain verified unique twin with content markers
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 3: Global Languages */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-ai-accent/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      3
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-xl flex items-center justify-center shadow-lg">
+                        <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">Multi Languages</h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        International & local language support
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 4: Live Internet */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-logo-teal/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      4
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-xl flex items-center justify-center shadow-lg">
+                        <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">Live Internet</h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Turn chats into monetizable blogs
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Desktop/Tablet: Scrolling Animation */}
+              <div className="hidden sm:flex animate-marquee-features relative z-10">
                 {/* Block 1: Cards 1-4 */}
                 <div className="flex gap-2 min-w-full justify-center items-stretch">
                   {/* Card 1: AI Phone Assistant */}
