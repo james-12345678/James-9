@@ -77,15 +77,15 @@ const Settings = () => {
   };
 
   return (
-    <div className="p-4 sm:p-6 max-w-4xl mx-auto">
-      <div className="mb-4 sm:mb-6">
-        <h1 className="text-base font-bold mb-2 bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent">Settings</h1>
+    <div className="p-3 sm:p-4 max-w-4xl mx-auto">
+      <div className="mb-3 sm:mb-4">
+        <h1 className="text-sm sm:text-base font-bold mb-2 bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent">Settings</h1>
         <p className="text-xs text-foreground font-medium">
           Manage your account, Twin behavior, and preferences
         </p>
       </div>
 
-      <div className="grid gap-4 sm:gap-6">
+      <div className="grid gap-3 sm:gap-4">
         {/* Profile Settings */}
         <Card className="bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/30 shadow-md">
           <CardHeader>
