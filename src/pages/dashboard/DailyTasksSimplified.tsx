@@ -173,21 +173,21 @@ const DailyTasks = () => {
 
       {/* Completed Tasks */}
       {completedTasks.length > 0 && (
-        <div className="space-y-3">
-          <h2 className="text-sm font-semibold text-gray-800 dark:text-gray-200">Completed</h2>
+        <div className="space-y-2 sm:space-y-3">
+          <h2 className="text-xs sm:text-sm font-semibold text-gray-800 dark:text-gray-200">Completed</h2>
           {completedTasks.map((task) => (
             <Card key={task.id} className="bg-gradient-to-r from-green-50 to-electric-teal/8 border-green-300/60 shadow-sm">
-              <CardContent className="p-3">
-                <div className="flex items-start gap-3">
-                  <CheckCircle className="h-5 w-5 text-green-600 mt-0.5" />
-                  <div className="flex-1">
-                    <h3 className="text-xs font-medium text-green-700 line-through mb-1">
+              <CardContent className="p-2 sm:p-3">
+                <div className="flex items-start gap-2 sm:gap-3">
+                  <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-green-600 mt-0.5 flex-shrink-0" />
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-[10px] sm:text-xs font-medium text-green-700 line-through mb-1">
                       {task.title}
                     </h3>
                     {task.twinFeedback && (
-                      <div className="bg-electric-teal/15 rounded-lg p-3 mt-2 border border-electric-teal/20">
-                        <p className="text-xs text-electric-teal font-semibold mb-1">Your Twin:</p>
-                        <p className="text-xs text-gray-900 dark:text-gray-100 font-semibold">{task.twinFeedback}</p>
+                      <div className="bg-electric-teal/15 rounded-lg p-2 sm:p-3 mt-2 border border-electric-teal/20">
+                        <p className="text-[10px] sm:text-xs text-electric-teal font-semibold mb-1">Your Twin:</p>
+                        <p className="text-[10px] sm:text-xs text-gray-900 dark:text-gray-100 font-semibold">{task.twinFeedback}</p>
                       </div>
                     )}
                   </div>
