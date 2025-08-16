@@ -325,22 +325,22 @@ const Milestones = () => {
         </CardHeader>
         <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
           <div>
-            <h4 className="font-semibold text-xs mb-2">🎯 Objective</h4>
-            <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">🎯 Objective</h4>
+            <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.objective}
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-xs mb-2">⚙️ Method</h4>
-            <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">⚙️ Method</h4>
+            <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.method}
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-xs mb-2">✨ Outcome</h4>
-            <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">✨ Outcome</h4>
+            <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.outcome}
             </p>
           </div>
