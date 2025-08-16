@@ -216,7 +216,7 @@ const Milestones = () => {
       </Card>
 
       {/* Analytics Grid */}
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+      <div className="grid grid-cols-2 md:grid-cols-4 gap-2 sm:gap-3 mb-4 sm:mb-6">
         <Card className="bg-gradient-to-br from-neural-blue/5 to-electric-teal/5 border-electric-teal/20">
           <CardContent className="p-4 text-center">
             <div className="flex items-center justify-center gap-2 mb-1">
