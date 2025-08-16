@@ -295,25 +295,25 @@ const Milestones = () => {
       <Card
         className={`border-2 ${currentMilestone.phase === "autobiography" ? "border-blue-200 bg-blue-50" : "border-green-200 bg-green-50"}`}
       >
-        <CardHeader>
-          <div className="flex items-center gap-4">
+        <CardHeader className="p-3 sm:p-4">
+          <div className="flex items-center gap-3">
             <div
-              className={`w-16 h-16 rounded-full bg-gradient-to-r ${currentMilestone.color} flex items-center justify-center flex-shrink-0`}
+              className={`w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-r ${currentMilestone.color} flex items-center justify-center flex-shrink-0`}
             >
-              <currentMilestone.icon className="h-8 w-8 text-white" />
+              <currentMilestone.icon className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
             </div>
-            <div>
-              <CardTitle className="text-sm">
+            <div className="min-w-0 flex-1">
+              <CardTitle className="text-xs sm:text-sm">
                 {currentMilestone.title}
               </CardTitle>
-              <div className="flex items-center gap-2 mt-1">
-                <Badge variant="outline">Week {currentMilestone.week}</Badge>
+              <div className="flex flex-wrap items-center gap-1 sm:gap-2 mt-1">
+                <Badge variant="outline" className="text-[10px] sm:text-xs">Week {currentMilestone.week}</Badge>
                 <Badge
-                  className={
+                  className={`text-[10px] sm:text-xs ${
                     currentMilestone.phase === "autobiography"
                       ? "bg-blue-100 text-blue-800"
                       : "bg-green-100 text-green-800"
-                  }
+                  }`}
                 >
                   {currentMilestone.phase === "autobiography"
                     ? "Autobiography"
@@ -323,7 +323,7 @@ const Milestones = () => {
             </div>
           </div>
         </CardHeader>
-        <CardContent className="space-y-4">
+        <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
           <div>
             <h4 className="font-semibold text-xs mb-2">🎯 Objective</h4>
             <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
