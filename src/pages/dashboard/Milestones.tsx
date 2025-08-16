@@ -270,21 +270,21 @@ const Milestones = () => {
       </div>
 
       {/* Overall Progress */}
-      <Card className="mb-8">
-        <CardContent className="p-6">
-          <div className="flex items-center justify-between mb-4">
+      <Card className="mb-4 sm:mb-6">
+        <CardContent className="p-3 sm:p-4">
+          <div className="flex items-center justify-between mb-3">
             <h3 className="text-xs font-semibold">Overall Journey</h3>
-            <Badge variant="secondary">
+            <Badge variant="secondary" className="text-[10px] sm:text-xs">
               Week {currentWeek} of {totalWeeks}
             </Badge>
           </div>
-          <div className="w-full bg-gray-200 rounded-full h-3 mb-2">
+          <div className="w-full bg-gray-200 rounded-full h-2 sm:h-3 mb-2">
             <div
-              className="bg-gradient-to-r from-electric-teal to-cyber-blue h-3 rounded-full transition-all duration-300"
+              className="bg-gradient-to-r from-electric-teal to-cyber-blue h-2 sm:h-3 rounded-full transition-all duration-300"
               style={{ width: `${progressPercentage}%` }}
             ></div>
           </div>
-          <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+          <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
             {completedWeeks} weeks completed • {totalWeeks - completedWeeks}{" "}
             weeks remaining
           </p>
