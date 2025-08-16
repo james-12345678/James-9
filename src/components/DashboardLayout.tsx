@@ -475,9 +475,9 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
       </header>
 
       {/* Main content */}
-      <main className="flex-1 min-h-0 bg-gradient-to-br from-neural-blue/6 via-electric-teal/4 to-cyber-blue/6">
-        <div className="h-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 py-4 sm:py-6 lg:py-8">
-          <div className="h-full overflow-auto">
+      <main className="flex-1 bg-gradient-to-br from-neural-blue/6 via-electric-teal/4 to-cyber-blue/6 min-h-screen md:min-h-0">
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 py-4 sm:py-6 lg:py-8">
+          <div className="w-full">
             {children}
           </div>
         </div>
