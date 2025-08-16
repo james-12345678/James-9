@@ -372,9 +372,9 @@ const Index = () => {
               {/* Desktop/Tablet: Scrolling Animation */}
               <div className="hidden sm:flex animate-marquee-features relative z-10">
                 {/* Block 1: Cards 1-4 */}
-                <div className="flex gap-2 min-w-full justify-center items-stretch">
+                <div className="flex gap-3 sm:gap-2 min-w-full justify-center items-stretch">
                   {/* Card 1: AI Phone Assistant */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-electric-teal via-neural-blue to-cyber-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       1
                     </div>
