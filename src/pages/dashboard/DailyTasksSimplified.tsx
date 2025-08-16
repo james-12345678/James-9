@@ -82,19 +82,19 @@ const DailyTasks = () => {
 
       {/* Progress Overview */}
       <Card>
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-sm">
+        <CardHeader className="p-3 sm:p-4">
+          <CardTitle className="flex items-center gap-2 text-xs sm:text-sm">
             <TrendingUp className="h-4 w-4 text-electric-teal" />
             Today's Progress
           </CardTitle>
         </CardHeader>
-        <CardContent>
-          <div className="space-y-4">
+        <CardContent className="p-3 sm:p-4 pt-0">
+          <div className="space-y-3">
             <div className="flex items-center justify-between">
-              <span className="text-xs text-gray-900 dark:text-white font-semibold">
+              <span className="text-[10px] sm:text-xs text-gray-900 dark:text-white font-semibold">
                 {completedToday} of {totalTasks} tasks completed
               </span>
-              <span className="text-xs font-medium">
+              <span className="text-[10px] sm:text-xs font-medium">
                 {Math.round(progressPercentage)}%
               </span>
             </div>
