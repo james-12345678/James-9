@@ -66,9 +66,9 @@ const Analytics = () => {
   ];
 
   return (
-    <div className="space-y-4 sm:space-y-6 max-w-full">
-      <div className="mb-6">
-        <h1 className="text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Analytics</h1>
+    <div className="space-y-3 sm:space-y-4 max-w-full">
+      <div className="mb-3 sm:mb-4">
+        <h1 className="text-sm sm:text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Analytics</h1>
         <p className="text-xs text-gray-800 dark:text-gray-100 font-medium">
           Track your Twin training progress and insights
         </p>
