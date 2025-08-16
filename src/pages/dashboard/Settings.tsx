@@ -88,24 +88,24 @@ const Settings = () => {
       <div className="grid gap-3 sm:gap-4">
         {/* Profile Settings */}
         <Card className="bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/30 shadow-md">
-          <CardHeader>
+          <CardHeader className="p-3 sm:p-4">
             <CardTitle className="flex items-center gap-2 text-xs">
-              <User className="h-5 w-5" />
+              <User className="h-4 w-4 sm:h-5 sm:w-5" />
               Profile
             </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
-              <div className="space-y-2">
-                <Label htmlFor="name">Full Name</Label>
-                <Input id="name" defaultValue={user?.name} />
+          <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div className="space-y-1 sm:space-y-2">
+                <Label htmlFor="name" className="text-xs">Full Name</Label>
+                <Input id="name" defaultValue={user?.name} className="text-xs" />
               </div>
-              <div className="space-y-2">
-                <Label htmlFor="email">Email</Label>
-                <Input id="email" defaultValue={user?.email} disabled />
+              <div className="space-y-1 sm:space-y-2">
+                <Label htmlFor="email" className="text-xs">Email</Label>
+                <Input id="email" defaultValue={user?.email} disabled className="text-xs" />
               </div>
             </div>
-            <Button size="sm" className="text-xs">Save Changes</Button>
+            <Button size="sm" className="text-xs w-full sm:w-auto">Save Changes</Button>
           </CardContent>
         </Card>
 
