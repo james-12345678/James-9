@@ -52,12 +52,12 @@ const DailyTasks = () => {
   };
 
   return (
-    <div className="space-y-4 sm:space-y-6 max-w-full">
+    <div className="space-y-3 sm:space-y-4 max-w-full">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 sm:gap-4">
+      <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-3">
         <div>
-          <h1 className="text-base font-bold bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Daily Tasks</h1>
-          <p className="text-sm text-gray-800 dark:text-gray-200 font-medium">
+          <h1 className="text-sm sm:text-base font-bold bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Daily Tasks</h1>
+          <p className="text-xs sm:text-sm text-gray-800 dark:text-gray-200 font-medium">
             Complete tasks to help your Twin learn about you
           </p>
         </div>
