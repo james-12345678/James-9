@@ -74,7 +74,7 @@ const SimpleAuth = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-logo-teal/5 to-logo-blue/5 flex flex-col justify-center p-3 sm:p-6 md:items-center md:justify-center">
+    <div className="min-h-screen bg-gradient-to-br from-logo-teal/5 to-logo-blue/5 flex flex-col p-3 sm:p-6 md:items-center md:justify-center">
       {/* Back Button and Logo */}
       <div className="absolute top-4 left-4 right-4 flex justify-between items-center z-10">
         <Button
