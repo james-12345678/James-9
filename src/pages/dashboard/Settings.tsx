@@ -240,16 +240,16 @@ const Settings = () => {
               </div>
             </div>
 
-            <div className="pt-4">
-              <div className="text-xs text-foreground/80">
-                <p className="text-xs">
-                  <strong className="text-xs">Current Status:</strong>{" "}
+            <div className="pt-3">
+              <div className="text-xs text-foreground/80 space-y-1">
+                <p className="text-[10px] sm:text-xs">
+                  <strong className="text-[10px] sm:text-xs">Current Status:</strong>{" "}
                   {user?.completedAutobiography
                     ? "Ready for advanced training"
                     : "Learning your basics"}
                 </p>
-                <p className="text-xs">
-                  <strong className="text-xs">Training Progress:</strong> 68% complete
+                <p className="text-[10px] sm:text-xs">
+                  <strong className="text-[10px] sm:text-xs">Training Progress:</strong> 68% complete
                 </p>
               </div>
             </div>
