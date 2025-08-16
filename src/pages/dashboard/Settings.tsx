@@ -199,9 +199,9 @@ const Settings = () => {
                 </div>
               </div>
 
-              <div className="space-y-2">
+              <div className="space-y-1 sm:space-y-2">
                 <Label className="text-xs">Learning Mode</Label>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-1 sm:gap-2">
                   <Button
                     size="sm"
                     className="text-[10px] sm:text-xs"
