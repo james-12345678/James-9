@@ -111,17 +111,17 @@ const Settings = () => {
 
         {/* Twin Behavior */}
         <Card className="bg-gradient-to-br from-white to-electric-teal/8 border-cyber-blue/30 shadow-md">
-          <CardHeader>
+          <CardHeader className="p-3 sm:p-4">
             <CardTitle className="flex items-center gap-2 text-xs">
-              <Settings2 className="h-5 w-5 text-electric-teal" />
+              <Settings2 className="h-4 w-4 sm:h-5 sm:w-5 text-electric-teal" />
               Twin Behavior
             </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-4">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              <div className="space-y-2">
+          <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              <div className="space-y-1 sm:space-y-2">
                 <Label className="text-xs">Personality Style</Label>
-                <div className="flex flex-wrap gap-2">
+                <div className="flex flex-wrap gap-1 sm:gap-2">
                   <Button
                     size="sm"
                     className="text-xs"
