@@ -200,26 +200,26 @@ const DailyTasks = () => {
 
       {/* Weekly Progress */}
       <Card>
-        <CardHeader>
-          <CardTitle className="flex items-center gap-2 text-sm">
+        <CardHeader className="p-3 sm:p-4">
+          <CardTitle className="flex items-center gap-2 text-xs sm:text-sm">
             <Calendar className="h-4 w-4 text-electric-teal" />
             This Week's Progress
           </CardTitle>
         </CardHeader>
-        <CardContent>
-          <div className="flex justify-between items-end gap-2">
+        <CardContent className="p-3 sm:p-4 pt-0">
+          <div className="flex justify-between items-end gap-1 sm:gap-2">
             {weekProgress.map((day, index) => {
               const percentage = (day.completed / day.total) * 100;
               const isToday = index === 4; // Friday is "today" for demo
-              
+
               return (
-                <div key={day.day} className="flex flex-col items-center gap-2">
-                  <div className={`text-xs font-medium ${
+                <div key={day.day} className="flex flex-col items-center gap-1 sm:gap-2">
+                  <div className={`text-[9px] sm:text-xs font-medium ${
                     isToday ? "text-electric-teal font-medium" : "text-foreground"
                   }`}>
                     {day.day}
                   </div>
-                  <div className={`w-10 h-10 mx-auto rounded-full flex items-center justify-center text-xs font-medium ${
+                  <div className={`w-8 h-8 sm:w-10 sm:h-10 mx-auto rounded-full flex items-center justify-center text-[9px] sm:text-xs font-medium ${
                     percentage === 100
                       ? "bg-green-100 text-green-700 border-2 border-green-200"
                       : percentage > 50
@@ -228,7 +228,7 @@ const DailyTasks = () => {
                   }`}>
                     {day.completed}/{day.total}
                   </div>
-                  <div className="mt-2 h-2 bg-muted rounded-full overflow-hidden">
+                  <div className="mt-1 sm:mt-2 h-1.5 sm:h-2 w-8 sm:w-10 bg-muted rounded-full overflow-hidden">
                     <div
                       className={`h-full rounded-full transition-all duration-500 ${
                         percentage === 100 ? "bg-green-500" : "bg-electric-teal"
@@ -237,14 +237,14 @@ const DailyTasks = () => {
                     />
                   </div>
                   {percentage === 100 && (
-                    <Star className="h-3 w-3 text-yellow-500 mx-auto mt-1" />
+                    <Star className="h-2.5 w-2.5 sm:h-3 sm:w-3 text-yellow-500 mx-auto mt-0.5 sm:mt-1" />
                   )}
                 </div>
               );
             })}
           </div>
-          <div className="mt-4 text-center">
-            <p className="text-xs text-gray-900 dark:text-white font-semibold">
+          <div className="mt-3 sm:mt-4 text-center">
+            <p className="text-[10px] sm:text-xs text-gray-900 dark:text-white font-semibold">
               Weekly completion: <span className="font-medium text-electric-teal">58%</span>
             </p>
           </div>
