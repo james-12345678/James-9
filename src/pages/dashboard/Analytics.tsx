@@ -75,7 +75,7 @@ const Analytics = () => {
       </div>
 
       {/* Key Stats */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-4 sm:mb-6">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 mb-3 sm:mb-4">
         <Card className="bg-gradient-to-br from-electric-teal/12 to-neural-blue/12 border-electric-teal/30 shadow-md">
           <CardContent className="p-3 sm:p-4 text-center">
             <div className="text-base font-bold text-electric-teal">
