@@ -182,11 +182,11 @@ const Milestones = () => {
   const analytics = getWeeklyAnalytics(currentWeek, currentMilestone);
 
   return (
-    <div className="space-y-4 sm:space-y-6 lg:space-y-8 max-w-full">
+    <div className="space-y-3 sm:space-y-4 lg:space-y-6 max-w-full">
       {/* Header */}
-      <div className="mb-8">
-        <h1 className="text-base font-bold mb-2 flex items-center gap-3 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">
-          <Trophy className="h-6 w-6 text-electric-teal" />
+      <div className="mb-4 sm:mb-6">
+        <h1 className="text-sm sm:text-base font-bold mb-2 flex items-center gap-2 sm:gap-3 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">
+          <Trophy className="h-5 w-5 sm:h-6 sm:w-6 text-electric-teal" />
           Week {currentWeek} Milestone
         </h1>
         <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
