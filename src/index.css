@@ -288,6 +288,98 @@
     font-weight: 700;
   }
 
+  /* Builder.io-inspired spacing scale - reduces empty spaces */
+  .space-y-tight > * + * { margin-top: 0.5rem; }
+  .space-y-snug > * + * { margin-top: 0.75rem; }
+  .space-y-normal > * + * { margin-top: 1rem; }
+  .space-y-relaxed > * + * { margin-top: 1.5rem; }
+  .space-y-loose > * + * { margin-top: 2rem; }
+
+  /* Section spacing - consistent across pages */
+  .section-tight { padding: 2rem 0; }
+  .section-normal { padding: 3rem 0; }
+  .section-relaxed { padding: 4rem 0; }
+  .section-loose { padding: 6rem 0; }
+
+  @media (min-width: 768px) {
+    .section-tight { padding: 3rem 0; }
+    .section-normal { padding: 4rem 0; }
+    .section-relaxed { padding: 6rem 0; }
+    .section-loose { padding: 8rem 0; }
+  }
+
+  /* Content spacing utilities */
+  .content-spacing > * + * { margin-top: 1rem; }
+  .content-spacing-tight > * + * { margin-top: 0.75rem; }
+  .content-spacing-loose > * + * { margin-top: 1.5rem; }
+
+  /* Typography hierarchy utilities */
+  .heading-primary {
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+  }
+
+  .heading-secondary {
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .heading-tertiary {
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  .body-large {
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+
+  .body-normal {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  .body-small {
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  @media (min-width: 768px) {
+    .heading-primary {
+      font-size: 3rem;
+    }
+    .heading-secondary {
+      font-size: 2.25rem;
+    }
+    .heading-tertiary {
+      font-size: 1.875rem;
+    }
+    .body-large {
+      font-size: 1.25rem;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .heading-primary {
+      font-size: 3.75rem;
+    }
+    .heading-secondary {
+      font-size: 2.75rem;
+    }
+    .heading-tertiary {
+      font-size: 2rem;
+    }
+  }
+
   /* Clean heading hierarchy with Poppins and consistent sizing */
   h1 { font-size: 32px; font-weight: 600; color: hsl(220 39% 8%); font-family: 'Poppins', 'Inter', sans-serif; line-height: 1.2; }
   h2 { font-size: 28px; font-weight: 600; color: hsl(220 39% 8%); font-family: 'Poppins', 'Inter', sans-serif; line-height: 1.3; }
