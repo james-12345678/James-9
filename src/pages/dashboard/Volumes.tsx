@@ -95,9 +95,11 @@ const Volumes = () => {
   });
 
   return (
-    <div className="p-4 sm:p-6 max-w-4xl mx-auto">
-      <div className="mb-4 sm:mb-6">
-        <h1 className="text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Your Volumes</h1>
+    <div className="max-w-4xl mx-auto space-y-3 sm:space-y-4 mobile-scroll-safe">
+      <div className="mb-3 sm:mb-4">
+        <h1 className="text-sm sm:text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">
+          Your Volumes
+        </h1>
         <p className="text-xs text-gray-800 dark:text-gray-100 font-medium">
           Your personal library of shared memories and experiences
         </p>
@@ -153,7 +155,9 @@ const Volumes = () => {
             <div className="text-base font-bold text-electric-teal">
               {entries.length}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Total Entries</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Total Entries
+            </div>
           </CardContent>
         </Card>
         <Card className="bg-gradient-to-br from-electric-teal/12 to-neural-blue/12 border-electric-teal/30 shadow-md">
@@ -161,7 +165,9 @@ const Volumes = () => {
             <div className="text-base font-bold text-electric-teal">
               {entries.filter((e) => e.type === "text").length}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Text</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Text
+            </div>
           </CardContent>
         </Card>
         <Card className="bg-gradient-to-br from-neural-blue/12 to-cyber-blue/12 border-neural-blue/30 shadow-md">
@@ -169,7 +175,9 @@ const Volumes = () => {
             <div className="text-base font-bold text-neural-blue">
               {entries.filter((e) => e.type === "image").length}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Images</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Images
+            </div>
           </CardContent>
         </Card>
         <Card className="bg-gradient-to-br from-cyber-blue/12 to-ai-accent/12 border-cyber-blue/30 shadow-md">
@@ -177,7 +185,9 @@ const Volumes = () => {
             <div className="text-base font-bold text-cyber-blue">
               {entries.filter((e) => e.type === "audio").length}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Audio</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Audio
+            </div>
           </CardContent>
         </Card>
       </div>
@@ -185,7 +195,10 @@ const Volumes = () => {
       {/* Entries List */}
       <div className="space-y-4">
         {filteredEntries.map((entry) => (
-          <Card key={entry.id} className="hover:shadow-lg hover:shadow-electric-teal/20 transition-all duration-300 hover:border-electric-teal/30 bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/20 shadow-sm">
+          <Card
+            key={entry.id}
+            className="hover:shadow-lg hover:shadow-electric-teal/20 transition-all duration-300 hover:border-electric-teal/30 bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/20 shadow-sm"
+          >
             <CardContent className="p-4">
               <div className="flex items-start justify-between">
                 <div className="flex items-start gap-3 flex-1">

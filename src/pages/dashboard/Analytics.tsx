@@ -66,22 +66,26 @@ const Analytics = () => {
   ];
 
   return (
-    <div className="space-y-4 sm:space-y-6 max-w-full">
-      <div className="mb-6">
-        <h1 className="text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Analytics</h1>
+    <div className="space-y-3 sm:space-y-4 max-w-full mobile-scroll-safe">
+      <div className="mb-3 sm:mb-4">
+        <h1 className="text-sm sm:text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">
+          Analytics
+        </h1>
         <p className="text-xs text-gray-800 dark:text-gray-100 font-medium">
           Track your Twin training progress and insights
         </p>
       </div>
 
       {/* Key Stats */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mb-4 sm:mb-6">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 mb-3 sm:mb-4">
         <Card className="bg-gradient-to-br from-electric-teal/12 to-neural-blue/12 border-electric-teal/30 shadow-md">
           <CardContent className="p-3 sm:p-4 text-center">
             <div className="text-base font-bold text-electric-teal">
               {stats.totalEntries}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Total Entries</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Total Entries
+            </div>
           </CardContent>
         </Card>
 
@@ -90,7 +94,9 @@ const Analytics = () => {
             <div className="text-base font-bold text-cyber-blue">
               {stats.weeklyStreak}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Day Streak</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Day Streak
+            </div>
           </CardContent>
         </Card>
 
@@ -99,7 +105,9 @@ const Analytics = () => {
             <div className="text-base font-bold text-ai-accent">
               {stats.totalPoints}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Total Points</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Total Points
+            </div>
           </CardContent>
         </Card>
 
@@ -108,7 +116,9 @@ const Analytics = () => {
             <div className="text-base font-bold text-neural-blue">
               {stats.averageDaily}
             </div>
-            <div className="text-xs text-gray-900 dark:text-white font-semibold">Daily Average</div>
+            <div className="text-xs text-gray-900 dark:text-white font-semibold">
+              Daily Average
+            </div>
           </CardContent>
         </Card>
       </div>
@@ -188,7 +198,9 @@ const Analytics = () => {
                       </span>
                     </div>
                   </div>
-                  <span className="text-xs text-electric-teal font-semibold">+{day.points}</span>
+                  <span className="text-xs text-electric-teal font-semibold">
+                    +{day.points}
+                  </span>
                 </div>
               ))}
             </div>

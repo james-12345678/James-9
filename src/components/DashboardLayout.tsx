@@ -40,56 +40,59 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
   const [notificationsOpen, setNotificationsOpen] = useState(false);
   const [showAllNotifications, setShowAllNotifications] = useState(false);
 
-  const navigationItems = useMemo(() => [
-    {
-      name: "My Twin",
-      href: "/train-your-twin-app",
-      icon: User,
-      current: location.pathname === "/train-your-twin-app",
-    },
-    {
-      name: "Milestones",
-      href: "/train-your-twin-app/milestones",
-      icon: Trophy,
-      current: location.pathname === "/train-your-twin-app/milestones",
-    },
-    {
-      name: "Daily Tasks",
-      href: "/train-your-twin-app/tasks",
-      icon: Calendar,
-      current: location.pathname === "/train-your-twin-app/tasks",
-    },
-    {
-      name: "Twin Courses",
-      href: "/train-your-twin-app/courses",
-      icon: GraduationCap,
-      current: location.pathname === "/train-your-twin-app/courses",
-      locked: false,
-    },
-    {
-      name: "Volumes",
-      href: "/train-your-twin-app/volumes",
-      icon: Archive,
-      current: location.pathname === "/train-your-twin-app/volumes",
-    },
-    {
-      name: "Settings",
-      href: "/train-your-twin-app/settings",
-      icon: Settings,
-      current: location.pathname === "/train-your-twin-app/settings",
-    },
-    {
-      name: "Analytics",
-      href: "/train-your-twin-app/analytics",
-      icon: BarChart3,
-      current: location.pathname === "/train-your-twin-app/analytics",
-    },
-  ], [location.pathname]);
+  const navigationItems = useMemo(
+    () => [
+      {
+        name: "My Twin",
+        href: "/train-your-twin-app",
+        icon: User,
+        current: location.pathname === "/train-your-twin-app",
+      },
+      {
+        name: "Milestones",
+        href: "/train-your-twin-app/milestones",
+        icon: Trophy,
+        current: location.pathname === "/train-your-twin-app/milestones",
+      },
+      {
+        name: "Daily Tasks",
+        href: "/train-your-twin-app/tasks",
+        icon: Calendar,
+        current: location.pathname === "/train-your-twin-app/tasks",
+      },
+      {
+        name: "Twin Courses",
+        href: "/train-your-twin-app/courses",
+        icon: GraduationCap,
+        current: location.pathname === "/train-your-twin-app/courses",
+        locked: false,
+      },
+      {
+        name: "Volumes",
+        href: "/train-your-twin-app/volumes",
+        icon: Archive,
+        current: location.pathname === "/train-your-twin-app/volumes",
+      },
+      {
+        name: "Settings",
+        href: "/train-your-twin-app/settings",
+        icon: Settings,
+        current: location.pathname === "/train-your-twin-app/settings",
+      },
+      {
+        name: "Analytics",
+        href: "/train-your-twin-app/analytics",
+        icon: BarChart3,
+        current: location.pathname === "/train-your-twin-app/analytics",
+      },
+    ],
+    [location.pathname],
+  );
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-background flex flex-col relative">
       {/* Top Header */}
-      <header className="bg-white border-b border-gray-200 sticky top-0 z-40 shadow-md">
+      <header className="bg-white border-b border-gray-200 sticky top-0 z-40 shadow-md flex-shrink-0">
         <div className="header-container mx-auto px-2 sm:px-3 lg:px-6 xl:px-8">
           <div className="flex h-16 sm:h-18 lg:h-20 xl:h-24 items-center justify-between gap-4 lg:gap-8">
             {/* Logo */}
@@ -104,7 +107,6 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                   className="responsive-logo header-logo h-10 w-10 sm:h-12 sm:w-12 lg:h-16 lg:w-16 xl:h-20 xl:w-20 2xl:h-24 2xl:w-24"
                 />
               </Link>
-
             </div>
 
             {/* Navigation Section */}
@@ -241,8 +243,12 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                   <DropdownMenuContent align="end" className="w-80">
                     <DropdownMenuLabel className="font-normal">
                       <div className="flex items-center justify-between">
-                        <p className="text-sm font-semibold text-gray-900 dark:text-white">Notifications</p>
-                        <span className="text-xs text-muted-foreground">{showAllNotifications ? '4' : '2'} new</span>
+                        <p className="text-sm font-semibold text-gray-900 dark:text-white">
+                          Notifications
+                        </p>
+                        <span className="text-xs text-muted-foreground">
+                          {showAllNotifications ? "4" : "2"} new
+                        </span>
                       </div>
                     </DropdownMenuLabel>
                     <DropdownMenuSeparator />
@@ -250,19 +256,33 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                     {/* First 2 Notifications - Always Visible */}
                     <DropdownMenuItem className="flex flex-col items-start p-3 space-y-1">
                       <div className="flex items-center justify-between w-full">
-                        <span className="text-xs font-medium text-gray-800 dark:text-gray-100">Twin Training Complete</span>
-                        <span className="text-xs text-muted-foreground">2m ago</span>
+                        <span className="text-xs font-medium text-gray-800 dark:text-gray-100">
+                          Twin Training Complete
+                        </span>
+                        <span className="text-xs text-muted-foreground">
+                          2m ago
+                        </span>
                       </div>
-                      <p className="text-xs text-gray-600 dark:text-gray-300">Your AI Twin has completed the morning creativity session training.</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-300">
+                        Your AI Twin has completed the morning creativity
+                        session training.
+                      </p>
                       <div className="w-2 h-2 bg-electric-teal rounded-full"></div>
                     </DropdownMenuItem>
 
                     <DropdownMenuItem className="flex flex-col items-start p-3 space-y-1">
                       <div className="flex items-center justify-between w-full">
-                        <span className="text-xs font-medium text-gray-800 dark:text-gray-100">New Course Available</span>
-                        <span className="text-xs text-muted-foreground">1h ago</span>
+                        <span className="text-xs font-medium text-gray-800 dark:text-gray-100">
+                          New Course Available
+                        </span>
+                        <span className="text-xs text-muted-foreground">
+                          1h ago
+                        </span>
                       </div>
-                      <p className="text-xs text-gray-600 dark:text-gray-300">Advanced Problem Solving techniques course is now available in your library.</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-300">
+                        Advanced Problem Solving techniques course is now
+                        available in your library.
+                      </p>
                       <div className="w-2 h-2 bg-neural-blue rounded-full"></div>
                     </DropdownMenuItem>
 
@@ -271,19 +291,33 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                       <>
                         <DropdownMenuItem className="flex flex-col items-start p-3 space-y-1">
                           <div className="flex items-center justify-between w-full">
-                            <span className="text-xs font-medium text-gray-800 dark:text-gray-100">Weekly Analytics Ready</span>
-                            <span className="text-xs text-muted-foreground">3h ago</span>
+                            <span className="text-xs font-medium text-gray-800 dark:text-gray-100">
+                              Weekly Analytics Ready
+                            </span>
+                            <span className="text-xs text-muted-foreground">
+                              3h ago
+                            </span>
                           </div>
-                          <p className="text-xs text-gray-600 dark:text-gray-300">Your weekly Twin performance analytics report is ready for review.</p>
+                          <p className="text-xs text-gray-600 dark:text-gray-300">
+                            Your weekly Twin performance analytics report is
+                            ready for review.
+                          </p>
                           <div className="w-2 h-2 bg-ai-accent rounded-full"></div>
                         </DropdownMenuItem>
 
                         <DropdownMenuItem className="flex flex-col items-start p-3 space-y-1">
                           <div className="flex items-center justify-between w-full">
-                            <span className="text-xs font-medium text-gray-800 dark:text-gray-100">Twin Download Ready</span>
-                            <span className="text-xs text-muted-foreground">5h ago</span>
+                            <span className="text-xs font-medium text-gray-800 dark:text-gray-100">
+                              Twin Download Ready
+                            </span>
+                            <span className="text-xs text-muted-foreground">
+                              5h ago
+                            </span>
                           </div>
-                          <p className="text-xs text-gray-600 dark:text-gray-300">Your personalized AI Twin is ready for download to your device.</p>
+                          <p className="text-xs text-gray-600 dark:text-gray-300">
+                            Your personalized AI Twin is ready for download to
+                            your device.
+                          </p>
                           <div className="w-2 h-2 bg-logo-blue rounded-full"></div>
                         </DropdownMenuItem>
                       </>
@@ -302,7 +336,9 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                       }}
                     >
                       <span className="text-xs text-electric-teal hover:text-electric-teal/80 cursor-pointer w-full">
-                        {showAllNotifications ? 'Show less' : 'View all notifications'}
+                        {showAllNotifications
+                          ? "Show less"
+                          : "View all notifications"}
                       </span>
                     </DropdownMenuItem>
                   </DropdownMenuContent>
@@ -320,7 +356,9 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                   <DropdownMenuContent align="end" className="w-48">
                     <DropdownMenuLabel className="font-normal">
                       <div className="flex flex-col space-y-1">
-                        <p className="text-xs font-semibold leading-none text-gray-900 dark:text-white">{user?.name}</p>
+                        <p className="text-xs font-semibold leading-none text-gray-900 dark:text-white">
+                          {user?.name}
+                        </p>
                         <p className="text-xs leading-none text-gray-600 dark:text-gray-300">
                           {user?.email}
                         </p>
@@ -328,31 +366,46 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
                     </DropdownMenuLabel>
                     <DropdownMenuSeparator />
                     <DropdownMenuItem asChild>
-                      <Link to="/train-your-twin-app" className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer">
+                      <Link
+                        to="/train-your-twin-app"
+                        className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer"
+                      >
                         <UserCircle className="mr-2 h-3 w-3" />
                         <span>My Twin</span>
                       </Link>
                     </DropdownMenuItem>
                     <DropdownMenuItem asChild>
-                      <Link to="/train-your-twin-app/settings" className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer">
+                      <Link
+                        to="/train-your-twin-app/settings"
+                        className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer"
+                      >
                         <Settings className="mr-2 h-3 w-3" />
                         <span>Settings</span>
                       </Link>
                     </DropdownMenuItem>
                     <DropdownMenuItem asChild>
-                      <Link to="/train-your-twin-app/analytics" className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer">
+                      <Link
+                        to="/train-your-twin-app/analytics"
+                        className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer"
+                      >
                         <BarChart3 className="mr-2 h-3 w-3" />
                         <span>Analytics</span>
                       </Link>
                     </DropdownMenuItem>
                     <DropdownMenuItem asChild>
-                      <Link to="/train-your-twin-app/courses" className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer">
+                      <Link
+                        to="/train-your-twin-app/courses"
+                        className="text-xs font-medium text-gray-800 dark:text-gray-100 hover:text-electric-teal cursor-pointer"
+                      >
                         <BookOpen className="mr-2 h-3 w-3" />
                         <span>Courses</span>
                       </Link>
                     </DropdownMenuItem>
                     <DropdownMenuSeparator />
-                    <DropdownMenuItem onClick={logout} className="text-xs font-medium text-red-600 hover:text-red-700 focus:text-red-700 cursor-pointer">
+                    <DropdownMenuItem
+                      onClick={logout}
+                      className="text-xs font-medium text-red-600 hover:text-red-700 focus:text-red-700 cursor-pointer"
+                    >
                       <LogOut className="mr-2 h-3 w-3" />
                       <span>Sign out</span>
                     </DropdownMenuItem>
@@ -475,11 +528,12 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
       </header>
 
       {/* Main content */}
-      <main className="flex-1 min-h-0 bg-gradient-to-br from-neural-blue/6 via-electric-teal/4 to-cyber-blue/6">
-        <div className="h-full max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 py-4 sm:py-6 lg:py-8">
-          <div className="h-full overflow-auto">
-            {children}
-          </div>
+      <main
+        className="flex-1 bg-gradient-to-br from-neural-blue/6 via-electric-teal/4 to-cyber-blue/6 overflow-y-auto min-h-0"
+        style={{ WebkitOverflowScrolling: "touch" }}
+      >
+        <div className="max-w-7xl mx-auto px-3 sm:px-4 lg:px-6 xl:px-8 py-4 sm:py-6 lg:py-8 pb-8 sm:pb-12">
+          <div className="w-full">{children}</div>
         </div>
       </main>
     </div>

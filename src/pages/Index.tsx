@@ -78,7 +78,47 @@ const Index = () => {
                     You Share
                   </h3>
                   <div className="text-xs text-muted-foreground mb-4 sm:mb-6">
-                    Tell <span className="relative">your<div className="absolute top-6 sm:top-8 left-1/2 transform -translate-x-1/2 w-3 h-3 sm:w-4 sm:h-4 rotate-[135deg]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="hsl(174, 100%, 42%)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/></svg></div></span> story through <span className="relative">daily<div className="absolute top-6 sm:top-8 left-1/2 transform -translate-x-1/2 w-3 h-3 sm:w-4 sm:h-4 rotate-[225deg]"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="hsl(207, 90%, 54%)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/></svg></div></span> tasks
+                    Tell{" "}
+                    <span className="relative">
+                      your
+                      <div className="absolute top-6 sm:top-8 left-1/2 transform -translate-x-1/2 w-3 h-3 sm:w-4 sm:h-4 rotate-[135deg]">
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            d="M5 12H19M19 12L12 5M19 12L12 19"
+                            stroke="hsl(174, 100%, 42%)"
+                            strokeWidth="2.5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          />
+                        </svg>
+                      </div>
+                    </span>{" "}
+                    story through{" "}
+                    <span className="relative">
+                      daily
+                      <div className="absolute top-6 sm:top-8 left-1/2 transform -translate-x-1/2 w-3 h-3 sm:w-4 sm:h-4 rotate-[225deg]">
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                        >
+                          <path
+                            d="M5 12H19M19 12L12 5M19 12L12 19"
+                            stroke="hsl(207, 90%, 54%)"
+                            strokeWidth="2.5"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          />
+                        </svg>
+                      </div>
+                    </span>{" "}
+                    tasks
                   </div>
                 </div>
 
@@ -107,8 +147,20 @@ const Index = () => {
                   {/* Horizontal arrow between steps 2 and 3 */}
                   <div className="flex items-center justify-center px-2">
                     <div className="w-5 h-5 flex items-center justify-center">
-                      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="hsl(174, 100%, 42%)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/>
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M5 12H19M19 12L12 5M19 12L12 19"
+                          stroke="hsl(174, 100%, 42%)"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                        />
                       </svg>
                     </div>
                   </div>
@@ -252,7 +304,10 @@ const Index = () => {
                   size="lg"
                   className="bg-gradient-to-r from-logo-teal to-logo-blue hover:from-logo-teal/90 hover:to-logo-blue/90 text-white px-6 sm:px-8 py-3 text-sm sm:text-sm font-bold shadow-2xl transition-colors duration-150 w-full sm:w-auto"
                 >
-                  <Link to="/login" className="flex items-center justify-center">
+                  <Link
+                    to="/login"
+                    className="flex items-center justify-center"
+                  >
                     Sign Up / Sign In
                     <ArrowRight className="ml-2 sm:ml-3 h-4 w-4 sm:h-5 sm:w-5" />
                   </Link>
@@ -260,7 +315,8 @@ const Index = () => {
               </div>
 
               <p className="text-[10px] sm:text-xs text-muted-foreground text-center max-w-md px-4 sm:px-0">
-                Join thousands who've already secured their competitive edge with personalized AI
+                Join thousands who've already secured their competitive edge
+                with personalized AI
               </p>
             </div>
           </div>
@@ -278,36 +334,182 @@ const Index = () => {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-16 sm:mb-20">
               <div className="inline-block px-6 py-3 bg-gradient-to-r from-electric-teal to-cyber-blue rounded-full border border-white/20 mb-8 shadow-xl">
-                <span className="text-sm font-bold text-white uppercase tracking-wider">AI Twin Capabilities</span>
+                <span className="text-sm font-bold text-white uppercase tracking-wider">
+                  AI Twin Capabilities
+                </span>
               </div>
               <h2 className="text-lg sm:text-xl font-bold mb-8">
-                <span className="bg-gradient-to-r from-electric-teal via-neural-blue to-cyber-blue bg-clip-text text-transparent">Automate, Scale, Grow</span>
+                <span className="bg-gradient-to-r from-electric-teal via-neural-blue to-cyber-blue bg-clip-text text-transparent">
+                  Automate, Scale, Grow
+                </span>
               </h2>
               <p className="text-xs text-foreground/90 max-w-4xl mx-auto mb-6 leading-relaxed">
-                Save time with smart automation that works like you do. Your AI Twin handles conversations while you focus on what matters most. Turn your expertise into income while your Twin engages clients and creates content that's uniquely yours.
+                Save time with smart automation that works like you do. Your AI
+                Twin handles conversations while you focus on what matters most.
+                Turn your expertise into income while your Twin engages clients
+                and creates content that's uniquely yours.
               </p>
             </div>
 
             {/* Enhanced AI Twin Capabilities Showcase */}
-            <div className="relative overflow-hidden py-12 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20 shadow-2xl">
+            <div className="relative overflow-hidden py-8 sm:py-12 bg-white/60 backdrop-blur-sm rounded-2xl border border-white/20 shadow-2xl">
               <div className="absolute inset-0 bg-gradient-to-r from-electric-teal/5 via-transparent to-cyber-blue/5"></div>
-              <div className="flex animate-marquee-features relative z-10">
-                {/* Block 1: Cards 1-4 */}
-                <div className="flex gap-2 min-w-full justify-center items-stretch">
+
+              {/* Mobile: Static Grid Layout */}
+              <div className="block sm:hidden px-4">
+                <div className="grid grid-cols-2 gap-3 max-w-sm mx-auto">
                   {/* Card 1: AI Phone Assistant */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-electric-teal/20 group">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-electric-teal via-neural-blue to-cyber-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       1
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-electric-teal to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-electric-teal to-neural-blue rounded-xl flex items-center justify-center shadow-lg">
+                        <svg
+                          className="w-4 h-4 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                          />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">
+                        AI Phone Assistant
+                      </h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Digital extension for texts, emails & searches
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 2: Blockchain Token */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-neural-blue/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      2
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-xl flex items-center justify-center shadow-lg">
+                        <svg
+                          className="w-4 h-4 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                          />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">
+                        Twin Token
+                      </h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Blockchain verified unique twin with content markers
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 3: Global Languages */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-ai-accent/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      3
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-xl flex items-center justify-center shadow-lg">
+                        <svg
+                          className="w-4 h-4 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"
+                          />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">
+                        Multi Languages
+                      </h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        International & local language support
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card 4: Live Internet */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-2xl shadow-xl p-3 border border-logo-teal/20 group">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      4
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-8 h-8 mx-auto mb-2 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-xl flex items-center justify-center shadow-lg">
+                        <svg
+                          className="w-4 h-4 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M13 10V3L4 14h7v7l9-11h-7z"
+                          />
+                        </svg>
+                      </div>
+                      <h3 className="text-xs text-black mb-1 font-bold leading-tight">
+                        Live Internet
+                      </h3>
+                      <p className="text-[9px] text-black/80 font-medium leading-tight text-center">
+                        Turn chats into monetizable blogs
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Desktop/Tablet: Scrolling Animation */}
+              <div className="hidden sm:flex animate-marquee-features relative z-10">
+                {/* Block 1: Cards 1-4 */}
+                <div className="flex gap-3 sm:gap-2 min-w-full justify-center items-stretch">
+                  {/* Card 1: AI Phone Assistant */}
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                    <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-electric-teal via-neural-blue to-cyber-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
+                      1
+                    </div>
+                    <div className="text-center flex flex-col h-full justify-center items-center pt-2">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-electric-teal to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">AI Phone Assistant</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          AI Phone Assistant
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Digital extension for texts, emails & searches
                         </p>
                       </div>
@@ -315,19 +517,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 2: Blockchain Token */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-neural-blue/20 hover:border-neural-blue hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-neural-blue/20 hover:border-neural-blue hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       2
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(59,130,246,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(59,130,246,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Twin Token</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Twin Token
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Blockchain verified unique twin with content markers
                         </p>
                       </div>
@@ -335,19 +549,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 3: Global Languages */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-ai-accent/20 hover:border-ai-accent hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-ai-accent/20 hover:border-ai-accent hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       3
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(168,85,247,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(168,85,247,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Multi Languages</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Multi Languages
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           International & local language support
                         </p>
                       </div>
@@ -355,19 +581,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 4: Live Internet */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-logo-teal/20 hover:border-logo-teal hover:shadow-[0_0_20px_rgba(20,184,166,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-logo-teal/20 hover:border-logo-teal hover:shadow-[0_0_20px_rgba(20,184,166,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       4
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(20,184,166,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(20,184,166,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M13 10V3L4 14h7v7l9-11h-7z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Live Internet</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Live Internet
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Turn chats into monetizable blogs
                         </p>
                       </div>
@@ -381,21 +619,33 @@ const Index = () => {
                 </div>
 
                 {/* Block 2: Cards 1-4 (Repeat for seamless loop) */}
-                <div className="flex gap-2 min-w-full justify-center items-stretch">
+                <div className="flex gap-3 sm:gap-2 min-w-full justify-center items-stretch">
                   {/* Card 1: AI Phone Assistant - Repeat */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-electric-teal/20 hover:border-electric-teal hover:shadow-[0_0_20px_rgba(13,185,190,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-electric-teal via-neural-blue to-cyber-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       1
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-electric-teal to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-electric-teal to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">AI Phone Assistant</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          AI Phone Assistant
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Digital extension for texts, emails & searches
                         </p>
                       </div>
@@ -403,19 +653,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 2: Blockchain Token - Repeat */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-neural-blue/20 hover:border-neural-blue hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-neural-blue/20 hover:border-neural-blue hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       2
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(59,130,246,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-neural-blue via-cyber-blue to-electric-teal rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(59,130,246,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Twin Token</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Twin Token
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Blockchain verified unique twin with content markers
                         </p>
                       </div>
@@ -423,19 +685,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 3: Global Languages - Repeat */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-ai-accent/20 hover:border-ai-accent hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-ai-accent/20 hover:border-ai-accent hover:shadow-[0_0_20px_rgba(168,85,247,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       3
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(168,85,247,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-ai-accent via-logo-blue to-neural-blue rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(168,85,247,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Multi Languages</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Multi Languages
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           International & local language support
                         </p>
                       </div>
@@ -443,19 +717,31 @@ const Index = () => {
                   </div>
 
                   {/* Card 4: Live Internet - Repeat */}
-                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-4 w-[145px] h-[155px] border border-logo-teal/20 hover:border-logo-teal hover:shadow-[0_0_20px_rgba(20,184,166,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
+                  <div className="relative bg-gradient-to-br from-white via-white/98 to-white/95 backdrop-blur-sm rounded-3xl shadow-2xl hover:shadow-[0_20px_50px_rgba(8,_112,_184,_0.15)] transition-all duration-700 p-3 sm:p-4 w-[120px] sm:w-[145px] h-[140px] sm:h-[155px] border border-logo-teal/20 hover:border-logo-teal hover:shadow-[0_0_20px_rgba(20,184,166,0.3)] group hover:scale-[1.08] transform hover:-translate-y-2">
                     <div className="absolute top-2 left-2 w-4 h-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-full text-white font-bold text-xs flex items-center justify-center shadow-md">
                       4
                     </div>
                     <div className="text-center flex flex-col h-full justify-center items-center pt-2">
-                      <div className="w-12 h-12 mx-auto mb-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(20,184,166,0.4)]">
-                        <svg className="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 mx-auto mb-3 sm:mb-4 bg-gradient-to-br from-logo-teal via-electric-teal to-ai-accent rounded-2xl flex items-center justify-center group-hover:scale-125 group-hover:rotate-6 transition-all duration-500 shadow-2xl group-hover:shadow-[0_8px_25px_rgba(20,184,166,0.4)]">
+                        <svg
+                          className="w-4 h-4 sm:w-5 sm:h-5 text-white"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2.5"
+                            d="M13 10V3L4 14h7v7l9-11h-7z"
+                          />
                         </svg>
                       </div>
                       <div className="px-2">
-                        <h3 className="text-[10.8px] text-black mb-2 font-['Inter'] font-bold leading-relaxed">Live Internet</h3>
-                        <p className="text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-relaxed">
+                        <h3 className="text-[9.5px] sm:text-[10.8px] text-black mb-1 sm:mb-2 font-['Inter'] font-bold leading-tight">
+                          Live Internet
+                        </h3>
+                        <p className="text-[8.5px] sm:text-[9.8px] text-black mb-1 font-['Inter'] font-medium leading-tight">
                           Turn chats into monetizable blogs
                         </p>
                       </div>
@@ -464,7 +750,6 @@ const Index = () => {
                 </div>
               </div>
             </div>
-
           </div>
         </div>
       </section>
@@ -531,7 +816,9 @@ const Index = () => {
                 <div className="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-logo-teal/20 to-logo-teal/40 mb-4 sm:mb-6">
                   <GraduationCap className="h-6 w-6 sm:h-8 sm:w-8 text-white" />
                 </div>
-                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">Student Twin</h3>
+                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">
+                  Student Twin
+                </h3>
                 <p className="text-xs sm:text-sm text-muted-foreground">
                   For learners of all ages.
                 </p>
@@ -544,7 +831,9 @@ const Index = () => {
                 <div className="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-logo-blue/20 to-logo-blue/40 mb-4 sm:mb-6">
                   <Briefcase className="h-6 w-6 sm:h-8 sm:w-8 text-logo-blue" />
                 </div>
-                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">Adult Twin</h3>
+                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">
+                  Adult Twin
+                </h3>
                 <p className="text-xs sm:text-sm text-muted-foreground">
                   Fast-track training for professionals.
                 </p>
@@ -557,7 +846,9 @@ const Index = () => {
                 <div className="inline-flex items-center justify-center w-12 h-12 sm:w-16 sm:h-16 rounded-full bg-gradient-to-br from-cyber-blue/20 to-cyber-blue/40 mb-4 sm:mb-6">
                   <Building2 className="h-6 w-6 sm:h-8 sm:w-8 text-cyber-blue" />
                 </div>
-                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">Enterprise Twin</h3>
+                <h3 className="text-base sm:text-base font-bold mb-2 sm:mb-3">
+                  Enterprise Twin
+                </h3>
                 <p className="text-sm sm:text-base text-muted-foreground">
                   Scalable AI solutions for teams.
                 </p>
@@ -671,9 +962,13 @@ const Index = () => {
                 <X className="w-4 h-4" />
               </Button>
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-3">Email Assistant</h3>
+            <h3 className="text-xl font-bold text-foreground mb-3">
+              Email Assistant
+            </h3>
             <p className="text-muted-foreground mb-6">
-              Your Twin reads, prioritizes, and responds to emails using your writing style and communication preferences. It learns from your past interactions to maintain your professional tone.
+              Your Twin reads, prioritizes, and responds to emails using your
+              writing style and communication preferences. It learns from your
+              past interactions to maintain your professional tone.
             </p>
             <div className="flex gap-3">
               <Button
@@ -710,9 +1005,14 @@ const Index = () => {
                 <X className="w-4 h-4" />
               </Button>
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-3">Smart Messaging</h3>
+            <h3 className="text-xl font-bold text-foreground mb-3">
+              Smart Messaging
+            </h3>
             <p className="text-muted-foreground mb-6">
-              Handle WhatsApp, Telegram, and other messaging platforms with intelligent responses that sound like you. Your Twin understands context and responds appropriately to different conversation types.
+              Handle WhatsApp, Telegram, and other messaging platforms with
+              intelligent responses that sound like you. Your Twin understands
+              context and responds appropriately to different conversation
+              types.
             </p>
             <div className="flex gap-3">
               <Button
@@ -749,9 +1049,13 @@ const Index = () => {
                 <X className="w-4 h-4" />
               </Button>
             </div>
-            <h3 className="text-xl font-bold text-foreground mb-3">Social Media Manager</h3>
+            <h3 className="text-xl font-bold text-foreground mb-3">
+              Social Media Manager
+            </h3>
             <p className="text-muted-foreground mb-6">
-              Post content, engage with followers, and maintain your social media presence across all platforms with your unique voice. Available on Mobile, Desktop, Tablet, and Web Browser.
+              Post content, engage with followers, and maintain your social
+              media presence across all platforms with your unique voice.
+              Available on Mobile, Desktop, Tablet, and Web Browser.
             </p>
             <div className="flex gap-3">
               <Button
@@ -771,7 +1075,6 @@ const Index = () => {
           </div>
         </div>
       )}
-
 
       {/* Training Progress Report Dialog */}
       <TrainingProgressReport
