@@ -95,7 +95,7 @@ const Volumes = () => {
   });
 
   return (
-    <div className="max-w-4xl mx-auto space-y-3 sm:space-y-4">
+    <div className="max-w-4xl mx-auto space-y-3 sm:space-y-4 mobile-scroll-safe">
       <div className="mb-3 sm:mb-4">
         <h1 className="text-sm sm:text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Your Volumes</h1>
         <p className="text-xs text-gray-800 dark:text-gray-100 font-medium">
