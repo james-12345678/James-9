@@ -210,6 +210,25 @@
     overflow-x: hidden;
   }
 
+  /* Mobile scroll utilities */
+  .mobile-scroll-safe {
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+    margin-bottom: 2rem;
+  }
+
+  @media (max-width: 768px) {
+    .mobile-scroll-safe {
+      padding-bottom: calc(env(safe-area-inset-bottom, 1rem) + 3rem);
+      margin-bottom: 3rem;
+    }
+  }
+
+  /* Ensure touch scrolling works properly on iOS */
+  .touch-scroll {
+    -webkit-overflow-scrolling: touch;
+    overflow-y: auto;
+  }
+
   /* Global font size adjustments for smaller text */
   .text-xs { font-size: 11px; }
   .text-sm { font-size: 13px; }
