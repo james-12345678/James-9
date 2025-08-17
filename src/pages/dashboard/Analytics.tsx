@@ -66,7 +66,7 @@ const Analytics = () => {
   ];
 
   return (
-    <div className="space-y-3 sm:space-y-4 max-w-full">
+    <div className="space-y-3 sm:space-y-4 max-w-full mobile-scroll-safe">
       <div className="mb-3 sm:mb-4">
         <h1 className="text-sm sm:text-base font-semibold mb-1 bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Analytics</h1>
         <p className="text-xs text-gray-800 dark:text-gray-100 font-medium">
