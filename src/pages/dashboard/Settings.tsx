@@ -77,7 +77,7 @@ const Settings = () => {
   };
 
   return (
-    <div className="p-3 sm:p-4 max-w-4xl mx-auto">
+    <div className="p-3 sm:p-4 max-w-4xl mx-auto mobile-scroll-safe">
       <div className="mb-3 sm:mb-4">
         <h1 className="text-sm sm:text-base font-bold mb-2 bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent">Settings</h1>
         <p className="text-xs text-foreground font-medium">
