@@ -56,7 +56,7 @@ const MyTwin = () => {
   const handleDownloadTwin = async () => {
     setDownloadingTwin(true);
     try {
-      await new Promise(resolve => setTimeout(resolve, 2000));
+      await new Promise((resolve) => setTimeout(resolve, 2000));
       alert(`🎉 Your AI Twin download has been initiated!
 
 📧 You will receive an email at ${user?.email} with:
@@ -66,8 +66,10 @@ const MyTwin = () => {
 
 ⏱️ Processing usually takes 2-5 minutes.`);
     } catch (error) {
-      console.error('Download request failed:', error);
-      alert('Failed to initiate Twin download. Please try again or contact support.');
+      console.error("Download request failed:", error);
+      alert(
+        "Failed to initiate Twin download. Please try again or contact support.",
+      );
     } finally {
       setDownloadingTwin(false);
     }
@@ -80,7 +82,10 @@ const MyTwin = () => {
       "What's a funny memory that always makes you smile?",
     ];
     const selectedPrompt = prompts[Math.floor(Math.random() * prompts.length)];
-    setInputText((prev) => prev + (prev ? "\n\n" : "") + `💭 Memory prompt: ${selectedPrompt}\n\n`);
+    setInputText(
+      (prev) =>
+        prev + (prev ? "\n\n" : "") + `💭 Memory prompt: ${selectedPrompt}\n\n`,
+    );
   };
 
   const handleRandomQuestion = () => {
@@ -89,8 +94,11 @@ const MyTwin = () => {
       "What's something you've always wanted to learn but haven't had the chance to?",
       "What's the best advice you've ever received?",
     ];
-    const selectedQuestion = questions[Math.floor(Math.random() * questions.length)];
-    setInputText((prev) => prev + (prev ? "\n\n" : "") + `❓ ${selectedQuestion}\n\n`);
+    const selectedQuestion =
+      questions[Math.floor(Math.random() * questions.length)];
+    setInputText(
+      (prev) => prev + (prev ? "\n\n" : "") + `❓ ${selectedQuestion}\n\n`,
+    );
   };
 
   const handleFeelingsCheck = () => {
@@ -99,8 +107,14 @@ const MyTwin = () => {
       "What emotions have you experienced most today?",
       "What's bringing you joy or excitement lately?",
     ];
-    const selectedPrompt = feelingsPrompts[Math.floor(Math.random() * feelingsPrompts.length)];
-    setInputText((prev) => prev + (prev ? "\n\n" : "") + `💚 Feelings check-in: ${selectedPrompt}\n\n`);
+    const selectedPrompt =
+      feelingsPrompts[Math.floor(Math.random() * feelingsPrompts.length)];
+    setInputText(
+      (prev) =>
+        prev +
+        (prev ? "\n\n" : "") +
+        `💚 Feelings check-in: ${selectedPrompt}\n\n`,
+    );
   };
 
   return (
@@ -166,8 +180,13 @@ const MyTwin = () => {
             </div>
             <div className="space-y-2">
               {twinPersonality.twinInsights.map((insight, index) => (
-                <div key={index} className="p-2 rounded bg-gradient-to-r from-logo-teal/5 to-logo-blue/5 border-l-2 border-logo-teal">
-                  <p className="text-[10px] sm:text-xs font-medium text-gray-800 dark:text-gray-100">{insight}</p>
+                <div
+                  key={index}
+                  className="p-2 rounded bg-gradient-to-r from-logo-teal/5 to-logo-blue/5 border-l-2 border-logo-teal"
+                >
+                  <p className="text-[10px] sm:text-xs font-medium text-gray-800 dark:text-gray-100">
+                    {insight}
+                  </p>
                 </div>
               ))}
             </div>
@@ -186,8 +205,13 @@ const MyTwin = () => {
             </div>
             <div className="space-y-2">
               {twinPersonality.conversationTopics.map((topic, index) => (
-                <div key={index} className="p-2 rounded bg-gradient-to-r from-logo-teal/5 to-logo-blue/5 border-l-2 border-logo-teal">
-                  <p className="text-[10px] sm:text-xs font-medium text-gray-800 dark:text-gray-100">{topic}</p>
+                <div
+                  key={index}
+                  className="p-2 rounded bg-gradient-to-r from-logo-teal/5 to-logo-blue/5 border-l-2 border-logo-teal"
+                >
+                  <p className="text-[10px] sm:text-xs font-medium text-gray-800 dark:text-gray-100">
+                    {topic}
+                  </p>
                 </div>
               ))}
             </div>
@@ -203,7 +227,8 @@ const MyTwin = () => {
             Share with Your Twin
           </h3>
           <p className="text-[10px] sm:text-xs text-gray-600 dark:text-gray-300 mb-3">
-            Share anything with your Twin to help it learn about you and your preferences.
+            Share anything with your Twin to help it learn about you and your
+            preferences.
           </p>
 
           {/* Quick Action Buttons */}
@@ -263,7 +288,9 @@ const MyTwin = () => {
                       alert(`${option.label} upload feature coming soon!`);
                     }}
                   >
-                    <option.icon className={`h-3 w-3 sm:h-4 sm:w-4 ${option.color}`} />
+                    <option.icon
+                      className={`h-3 w-3 sm:h-4 sm:w-4 ${option.color}`}
+                    />
                   </Button>
                 ))}
               </div>

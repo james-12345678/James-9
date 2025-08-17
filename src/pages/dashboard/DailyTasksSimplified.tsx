@@ -13,7 +13,13 @@ import {
   Plus,
   Star,
 } from "lucide-react";
-import { Task, defaultTasks, weekProgress, categoryIcons, categoryColors } from "./components/TaskData";
+import {
+  Task,
+  defaultTasks,
+  weekProgress,
+  categoryIcons,
+  categoryColors,
+} from "./components/TaskData";
 import { feedbackTemplates } from "./components/TaskTemplates";
 
 const DailyTasks = () => {
@@ -21,31 +27,36 @@ const DailyTasks = () => {
   const [taskResponse, setTaskResponse] = useState("");
   const [activeTask, setActiveTask] = useState<Task | null>(null);
 
-  const pendingTasks = tasks.filter(task => !task.completed);
-  const completedTasks = tasks.filter(task => task.completed);
+  const pendingTasks = tasks.filter((task) => !task.completed);
+  const completedTasks = tasks.filter((task) => task.completed);
 
-  const completedToday = tasks.filter(task => task.completed).length;
+  const completedToday = tasks.filter((task) => task.completed).length;
   const totalTasks = tasks.length;
-  const progressPercentage = totalTasks > 0 ? (completedToday / totalTasks) * 100 : 0;
+  const progressPercentage =
+    totalTasks > 0 ? (completedToday / totalTasks) * 100 : 0;
 
   const handleTaskComplete = (taskId: number) => {
     if (activeTask?.id === taskId && taskResponse.trim()) {
-      setTasks(tasks.map(task => {
-        if (task.id === taskId) {
-          const category = task.category as keyof typeof feedbackTemplates;
-          const templates = feedbackTemplates[category] || feedbackTemplates.Growth;
-          const feedback = templates[Math.floor(Math.random() * templates.length)];
-          
-          return {
-            ...task,
-            completed: true,
-            response: taskResponse,
-            twinFeedback: feedback,
-            completedAt: new Date().toISOString()
-          };
-        }
-        return task;
-      }));
+      setTasks(
+        tasks.map((task) => {
+          if (task.id === taskId) {
+            const category = task.category as keyof typeof feedbackTemplates;
+            const templates =
+              feedbackTemplates[category] || feedbackTemplates.Growth;
+            const feedback =
+              templates[Math.floor(Math.random() * templates.length)];
+
+            return {
+              ...task,
+              completed: true,
+              response: taskResponse,
+              twinFeedback: feedback,
+              completedAt: new Date().toISOString(),
+            };
+          }
+          return task;
+        }),
+      );
       setTaskResponse("");
       setActiveTask(null);
     }
@@ -56,7 +67,9 @@ const DailyTasks = () => {
       {/* Header */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-3">
         <div>
-          <h1 className="text-sm sm:text-base font-bold bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">Daily Tasks</h1>
+          <h1 className="text-sm sm:text-base font-bold bg-gradient-to-r from-electric-teal to-cyber-blue bg-clip-text text-transparent">
+            Daily Tasks
+          </h1>
           <p className="text-xs sm:text-sm text-gray-800 dark:text-gray-200 font-medium">
             Complete tasks to help your Twin learn about you
           </p>
@@ -113,7 +126,10 @@ const DailyTasks = () => {
         <div className="space-y-2 sm:space-y-3">
           <h2 className="text-xs sm:text-sm font-medium">Today's Tasks</h2>
           {pendingTasks.map((task) => (
-            <Card key={task.id} className="transition-all duration-300 hover:shadow-lg hover:shadow-electric-teal/20 hover:border-electric-teal/30 bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/20 shadow-sm">
+            <Card
+              key={task.id}
+              className="transition-all duration-300 hover:shadow-lg hover:shadow-electric-teal/20 hover:border-electric-teal/30 bg-gradient-to-br from-white to-neural-blue/8 border-electric-teal/20 shadow-sm"
+            >
               <CardContent className="p-3">
                 <div className="flex items-start gap-2 sm:gap-3">
                   <Button
@@ -125,11 +141,13 @@ const DailyTasks = () => {
                     }}
                     className="p-0 h-auto flex-shrink-0"
                   >
-                    <Circle className={`h-5 w-5 sm:h-6 sm:w-6 ${
-                      activeTask?.id === task.id
-                        ? "text-electric-teal"
-                        : "text-foreground/80 hover:text-electric-teal"
-                    }`} />
+                    <Circle
+                      className={`h-5 w-5 sm:h-6 sm:w-6 ${
+                        activeTask?.id === task.id
+                          ? "text-electric-teal"
+                          : "text-foreground/80 hover:text-electric-teal"
+                      }`}
+                    />
                   </Button>
 
                   <div className="flex-1 min-w-0">
@@ -174,9 +192,14 @@ const DailyTasks = () => {
       {/* Completed Tasks */}
       {completedTasks.length > 0 && (
         <div className="space-y-2 sm:space-y-3">
-          <h2 className="text-xs sm:text-sm font-semibold text-gray-800 dark:text-gray-200">Completed</h2>
+          <h2 className="text-xs sm:text-sm font-semibold text-gray-800 dark:text-gray-200">
+            Completed
+          </h2>
           {completedTasks.map((task) => (
-            <Card key={task.id} className="bg-gradient-to-r from-green-50 to-electric-teal/8 border-green-300/60 shadow-sm">
+            <Card
+              key={task.id}
+              className="bg-gradient-to-r from-green-50 to-electric-teal/8 border-green-300/60 shadow-sm"
+            >
               <CardContent className="p-2 sm:p-3">
                 <div className="flex items-start gap-2 sm:gap-3">
                   <CheckCircle className="h-4 w-4 sm:h-5 sm:w-5 text-green-600 mt-0.5 flex-shrink-0" />
@@ -186,8 +209,12 @@ const DailyTasks = () => {
                     </h3>
                     {task.twinFeedback && (
                       <div className="bg-electric-teal/15 rounded-lg p-2 sm:p-3 mt-2 border border-electric-teal/20">
-                        <p className="text-[10px] sm:text-xs text-electric-teal font-semibold mb-1">Your Twin:</p>
-                        <p className="text-[10px] sm:text-xs text-gray-900 dark:text-gray-100 font-semibold">{task.twinFeedback}</p>
+                        <p className="text-[10px] sm:text-xs text-electric-teal font-semibold mb-1">
+                          Your Twin:
+                        </p>
+                        <p className="text-[10px] sm:text-xs text-gray-900 dark:text-gray-100 font-semibold">
+                          {task.twinFeedback}
+                        </p>
                       </div>
                     )}
                   </div>
@@ -213,19 +240,28 @@ const DailyTasks = () => {
               const isToday = index === 4; // Friday is "today" for demo
 
               return (
-                <div key={day.day} className="flex flex-col items-center gap-1 sm:gap-2">
-                  <div className={`text-[9px] sm:text-xs font-medium ${
-                    isToday ? "text-electric-teal font-medium" : "text-foreground"
-                  }`}>
+                <div
+                  key={day.day}
+                  className="flex flex-col items-center gap-1 sm:gap-2"
+                >
+                  <div
+                    className={`text-[9px] sm:text-xs font-medium ${
+                      isToday
+                        ? "text-electric-teal font-medium"
+                        : "text-foreground"
+                    }`}
+                  >
                     {day.day}
                   </div>
-                  <div className={`w-8 h-8 sm:w-10 sm:h-10 mx-auto rounded-full flex items-center justify-center text-[9px] sm:text-xs font-medium ${
-                    percentage === 100
-                      ? "bg-green-100 text-green-700 border-2 border-green-200"
-                      : percentage > 50
-                        ? "bg-electric-teal/20 text-electric-teal border-2 border-electric-teal/30"
-                        : "bg-muted text-foreground"
-                  }`}>
+                  <div
+                    className={`w-8 h-8 sm:w-10 sm:h-10 mx-auto rounded-full flex items-center justify-center text-[9px] sm:text-xs font-medium ${
+                      percentage === 100
+                        ? "bg-green-100 text-green-700 border-2 border-green-200"
+                        : percentage > 50
+                          ? "bg-electric-teal/20 text-electric-teal border-2 border-electric-teal/30"
+                          : "bg-muted text-foreground"
+                    }`}
+                  >
                     {day.completed}/{day.total}
                   </div>
                   <div className="mt-1 sm:mt-2 h-1.5 sm:h-2 w-8 sm:w-10 bg-muted rounded-full overflow-hidden">
@@ -245,7 +281,8 @@ const DailyTasks = () => {
           </div>
           <div className="mt-3 sm:mt-4 text-center">
             <p className="text-[10px] sm:text-xs text-gray-900 dark:text-white font-semibold">
-              Weekly completion: <span className="font-medium text-electric-teal">58%</span>
+              Weekly completion:{" "}
+              <span className="font-medium text-electric-teal">58%</span>
             </p>
           </div>
         </CardContent>

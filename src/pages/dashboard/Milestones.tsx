@@ -144,7 +144,8 @@ const Milestones = () => {
   const getWeeklyAnalytics = (week: number, milestone: any) => {
     // Analytics change based on the week and milestone focus
     const weeklyData = {
-      1: { // Foundational Self-Awareness week
+      1: {
+        // Foundational Self-Awareness week
         tasksCompleted: 12,
         totalTasks: 18,
         twinAccuracy: 45,
@@ -152,9 +153,10 @@ const Milestones = () => {
         streakDays: 4,
         timeSpent: "2.3 hrs",
         focusArea: "Self-Reflection",
-        insights: "Building personal value foundation"
+        insights: "Building personal value foundation",
       },
-      2: { // Learning Profile week
+      2: {
+        // Learning Profile week
         tasksCompleted: 28,
         totalTasks: 35,
         twinAccuracy: 62,
@@ -162,9 +164,10 @@ const Milestones = () => {
         streakDays: 8,
         timeSpent: "3.1 hrs",
         focusArea: "Learning Patterns",
-        insights: "Identifying optimal learning styles"
+        insights: "Identifying optimal learning styles",
       },
-      3: { // Independent Thinking & Choice week
+      3: {
+        // Independent Thinking & Choice week
         tasksCompleted: 47,
         totalTasks: 65,
         twinAccuracy: 78,
@@ -172,8 +175,8 @@ const Milestones = () => {
         streakDays: 12,
         timeSpent: "4.5 hrs",
         focusArea: "Decision Making",
-        insights: "Developing critical thinking patterns"
-      }
+        insights: "Developing critical thinking patterns",
+      },
     };
 
     return weeklyData[week as keyof typeof weeklyData] || weeklyData[1];
@@ -207,8 +210,12 @@ const Milestones = () => {
             <div className="flex items-center gap-2 sm:gap-3 mb-2">
               <currentMilestone.icon className="h-4 w-4 sm:h-5 sm:w-5 text-logo-teal flex-shrink-0" />
               <div className="min-w-0">
-                <h4 className="font-semibold text-xs text-electric-teal">{analytics.focusArea}</h4>
-                <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">{analytics.insights}</p>
+                <h4 className="font-semibold text-xs text-electric-teal">
+                  {analytics.focusArea}
+                </h4>
+                <p className="text-xs text-gray-800 dark:text-gray-200 font-medium">
+                  {analytics.insights}
+                </p>
               </div>
             </div>
           </div>
@@ -225,7 +232,9 @@ const Milestones = () => {
                 {analytics.tasksCompleted}
               </div>
             </div>
-            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Tasks Done</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
+              Tasks Done
+            </div>
             <div className="text-[10px] sm:text-xs text-electric-teal">
               of {analytics.totalTasks}
             </div>
@@ -240,7 +249,9 @@ const Milestones = () => {
                 {analytics.twinAccuracy}%
               </div>
             </div>
-            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Twin Accuracy</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
+              Twin Accuracy
+            </div>
           </CardContent>
         </Card>
 
@@ -252,7 +263,9 @@ const Milestones = () => {
                 {analytics.weeklyProgress}%
               </div>
             </div>
-            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">Week Progress</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
+              Week Progress
+            </div>
           </CardContent>
         </Card>
 
@@ -264,7 +277,9 @@ const Milestones = () => {
                 {analytics.timeSpent}
               </div>
             </div>
-            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">This Week</div>
+            <div className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium">
+              This Week
+            </div>
           </CardContent>
         </Card>
       </div>
@@ -307,7 +322,9 @@ const Milestones = () => {
                 {currentMilestone.title}
               </CardTitle>
               <div className="flex flex-wrap items-center gap-1 sm:gap-2 mt-1">
-                <Badge variant="outline" className="text-[10px] sm:text-xs">Week {currentMilestone.week}</Badge>
+                <Badge variant="outline" className="text-[10px] sm:text-xs">
+                  Week {currentMilestone.week}
+                </Badge>
                 <Badge
                   className={`text-[10px] sm:text-xs ${
                     currentMilestone.phase === "autobiography"
@@ -325,21 +342,27 @@ const Milestones = () => {
         </CardHeader>
         <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
           <div>
-            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">🎯 Objective</h4>
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">
+              🎯 Objective
+            </h4>
             <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.objective}
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">⚙️ Method</h4>
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">
+              ⚙️ Method
+            </h4>
             <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.method}
             </p>
           </div>
 
           <div>
-            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">✨ Outcome</h4>
+            <h4 className="font-semibold text-[10px] sm:text-xs mb-1 sm:mb-2">
+              ✨ Outcome
+            </h4>
             <p className="text-[10px] sm:text-xs text-gray-800 dark:text-gray-200 font-medium leading-relaxed">
               {currentMilestone.outcome}
             </p>

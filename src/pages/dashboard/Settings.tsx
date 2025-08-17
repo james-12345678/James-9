@@ -79,7 +79,9 @@ const Settings = () => {
   return (
     <div className="p-3 sm:p-4 max-w-4xl mx-auto mobile-scroll-safe">
       <div className="mb-3 sm:mb-4">
-        <h1 className="text-sm sm:text-base font-bold mb-2 bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent">Settings</h1>
+        <h1 className="text-sm sm:text-base font-bold mb-2 bg-gradient-to-r from-cyan-500 to-blue-500 bg-clip-text text-transparent">
+          Settings
+        </h1>
         <p className="text-xs text-foreground font-medium">
           Manage your account, Twin behavior, and preferences
         </p>
@@ -97,15 +99,30 @@ const Settings = () => {
           <CardContent className="space-y-3 p-3 sm:p-4 pt-0">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div className="space-y-1 sm:space-y-2">
-                <Label htmlFor="name" className="text-xs">Full Name</Label>
-                <Input id="name" defaultValue={user?.name} className="text-xs" />
+                <Label htmlFor="name" className="text-xs">
+                  Full Name
+                </Label>
+                <Input
+                  id="name"
+                  defaultValue={user?.name}
+                  className="text-xs"
+                />
               </div>
               <div className="space-y-1 sm:space-y-2">
-                <Label htmlFor="email" className="text-xs">Email</Label>
-                <Input id="email" defaultValue={user?.email} disabled className="text-xs" />
+                <Label htmlFor="email" className="text-xs">
+                  Email
+                </Label>
+                <Input
+                  id="email"
+                  defaultValue={user?.email}
+                  disabled
+                  className="text-xs"
+                />
               </div>
             </div>
-            <Button size="sm" className="text-xs w-full sm:w-auto">Save Changes</Button>
+            <Button size="sm" className="text-xs w-full sm:w-auto">
+              Save Changes
+            </Button>
           </CardContent>
         </Card>
 
@@ -243,13 +260,18 @@ const Settings = () => {
             <div className="pt-3">
               <div className="text-xs text-foreground/80 space-y-1">
                 <p className="text-[10px] sm:text-xs">
-                  <strong className="text-[10px] sm:text-xs">Current Status:</strong>{" "}
+                  <strong className="text-[10px] sm:text-xs">
+                    Current Status:
+                  </strong>{" "}
                   {user?.completedAutobiography
                     ? "Ready for advanced training"
                     : "Learning your basics"}
                 </p>
                 <p className="text-[10px] sm:text-xs">
-                  <strong className="text-[10px] sm:text-xs">Training Progress:</strong> 68% complete
+                  <strong className="text-[10px] sm:text-xs">
+                    Training Progress:
+                  </strong>{" "}
+                  68% complete
                 </p>
               </div>
             </div>
@@ -359,7 +381,9 @@ const Settings = () => {
             <div className="space-y-4">
               <div className="flex items-center justify-between">
                 <div>
-                  <Label className="text-xs">Share Progress with Community</Label>
+                  <Label className="text-xs">
+                    Share Progress with Community
+                  </Label>
                   <p className="text-xs text-foreground/80">
                     Allow others to see your achievements
                   </p>
@@ -401,7 +425,9 @@ const Settings = () => {
                   <Download className="h-4 w-4" />
                   Export Data
                 </Button>
-                <AlertDialog onOpenChange={(open) => !open && resetDeleteConfirmation()}>
+                <AlertDialog
+                  onOpenChange={(open) => !open && resetDeleteConfirmation()}
+                >
                   <AlertDialogTrigger asChild>
                     <Button
                       size="sm"
@@ -423,10 +449,15 @@ const Settings = () => {
                         <div>
                           {deleteConfirmStep === 0 && (
                             <div>
-                              <p>Are you sure you want to delete your account? This action cannot be undone and will:</p>
+                              <p>
+                                Are you sure you want to delete your account?
+                                This action cannot be undone and will:
+                              </p>
                               <ul className="list-disc list-inside mt-2 space-y-1">
                                 <li>Permanently delete all your data</li>
-                                <li>Remove your Twin and all training progress</li>
+                                <li>
+                                  Remove your Twin and all training progress
+                                </li>
                                 <li>Delete all your volumes and memories</li>
                                 <li>Cancel any active subscriptions</li>
                               </ul>
@@ -434,19 +465,25 @@ const Settings = () => {
                           )}
                           {deleteConfirmStep === 1 && (
                             <div className="space-y-4">
-                              <p>To confirm deletion, please type "DELETE" in the box below:</p>
+                              <p>
+                                To confirm deletion, please type "DELETE" in the
+                                box below:
+                              </p>
                               <Input
                                 placeholder="Type DELETE to confirm"
                                 value={deleteConfirmText}
-                                onChange={(e) => setDeleteConfirmText(e.target.value)}
+                                onChange={(e) =>
+                                  setDeleteConfirmText(e.target.value)
+                                }
                                 className="text-center"
                               />
                             </div>
                           )}
                           {deleteConfirmStep === 2 && (
                             <p className="text-red-600 font-medium">
-                              This is your final chance. Are you absolutely certain you want to permanently delete your account?
-                              This action is irreversible.
+                              This is your final chance. Are you absolutely
+                              certain you want to permanently delete your
+                              account? This action is irreversible.
                             </p>
                           )}
                         </div>
@@ -459,7 +496,10 @@ const Settings = () => {
                       <AlertDialogAction
                         onClick={handleDeleteAccount}
                         className="bg-red-600 hover:bg-red-700"
-                        disabled={deleteConfirmStep === 1 && deleteConfirmText !== "DELETE"}
+                        disabled={
+                          deleteConfirmStep === 1 &&
+                          deleteConfirmText !== "DELETE"
+                        }
                       >
                         {deleteConfirmStep === 0 && "Continue"}
                         {deleteConfirmStep === 1 && "Confirm"}
@@ -492,8 +532,9 @@ const Settings = () => {
             </div>
             <div className="text-xs text-foreground/80">
               <p className="text-xs">
-                <strong className="text-xs">Note:</strong> Pausing training will stop daily task
-                generation. Restarting will reset your Twin's learning progress.
+                <strong className="text-xs">Note:</strong> Pausing training will
+                stop daily task generation. Restarting will reset your Twin's
+                learning progress.
               </p>
             </div>
           </CardContent>
