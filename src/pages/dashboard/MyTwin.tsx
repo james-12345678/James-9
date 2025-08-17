@@ -104,7 +104,7 @@ const MyTwin = () => {
   };
 
   return (
-    <div className="space-y-3 sm:space-y-4 max-w-full">
+    <div className="space-y-3 sm:space-y-4 max-w-full mobile-scroll-safe">
       {/* Twin Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
         <div className="flex items-center gap-3">
