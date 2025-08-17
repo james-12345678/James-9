@@ -115,6 +115,14 @@
     @apply border-border;
   }
 
+  html {
+    /* Fix for mobile viewport and scrolling */
+    height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
   body {
     @apply bg-background text-foreground;
     font-family: 'Poppins', 'Inter', 'Roboto', 'Open Sans', system-ui, -apple-system, sans-serif;
@@ -123,6 +131,19 @@
     font-feature-settings:
       "rlig" 1,
       "calt" 1;
+    /* Ensure body can scroll on mobile */
+    min-height: 100%;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Fix for mobile browsers address bar behavior */
+  #root {
+    min-height: 100vh;
+    min-height: 100dvh; /* Use dynamic viewport height when supported */
+    position: relative;
   }
 
   /* Responsive header optimizations for Full HD (1920x1080) and down */
