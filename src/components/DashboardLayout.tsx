@@ -87,9 +87,9 @@ const DashboardLayout = ({ children }: DashboardLayoutProps) => {
   ], [location.pathname]);
 
   return (
-    <div className="min-h-screen bg-background flex flex-col">
+    <div className="min-h-screen bg-background flex flex-col relative">
       {/* Top Header */}
-      <header className="bg-white border-b border-gray-200 sticky top-0 z-40 shadow-md">
+      <header className="bg-white border-b border-gray-200 sticky top-0 z-40 shadow-md flex-shrink-0">
         <div className="header-container mx-auto px-2 sm:px-3 lg:px-6 xl:px-8">
           <div className="flex h-16 sm:h-18 lg:h-20 xl:h-24 items-center justify-between gap-4 lg:gap-8">
             {/* Logo */}
