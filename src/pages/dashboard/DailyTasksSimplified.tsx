@@ -52,7 +52,7 @@ const DailyTasks = () => {
   };
 
   return (
-    <div className="space-y-3 sm:space-y-4 max-w-full">
+    <div className="space-y-3 sm:space-y-4 max-w-full mobile-scroll-safe">
       {/* Header */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 sm:gap-3">
         <div>
